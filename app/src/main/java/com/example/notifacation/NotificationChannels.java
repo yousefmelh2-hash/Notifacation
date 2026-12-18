@@ -13,7 +13,7 @@ import android.os.Build;
 
 import androidx.core.app.NotificationCompat;
 
-public class NotificationChannels extends Application {
+public class NotificationChannels extends Application { // it also runs in the background alongside onCreate in the MainActivity
     public static final String CHANNEL_1_ID = "reminders";
 
     @Override
@@ -38,8 +38,8 @@ public class NotificationChannels extends Application {
 
             Notification notification = new NotificationCompat.Builder(context, CHANNEL_1_ID)
                     .setSmallIcon(R.drawable.my_notif_icon)
-                    .setContentTitle("Reminder #" + id)
-                    .setContentText("It is time!")
+                    .setContentTitle("الو")
+                    .setContentText("hi its me")
                     .setContentIntent(open)
                     .setAutoCancel(true)
                     .build();
